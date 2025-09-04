@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First EC2 Website</title>
+</head>
+<body>
+    <h1>Hello from Rahul's EC2!</h1>
+    <p>Apache is running perfectly 🚀</p>
+</body>
+</html>

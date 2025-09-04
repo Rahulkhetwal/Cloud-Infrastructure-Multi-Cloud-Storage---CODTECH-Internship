@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rahul's Portfolio Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            margin: 20px;
+        }
+
+        h1 {
+            color: #0077cc;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 250px;
+            border: 2px solid #0077cc;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Rahul's Portfolio!</h1>
+    <p>Check out my projects and work below 🚀</p>
+
+    <button onclick="showAlert()">Click Me</button>
+
+    <div class="gallery">
+        <img src="images/alarm-alarm.png" alt="Alarm Project">
+        <img src="images/alarm-ok.png" alt="Alarm OK Project">
+        <img src="images/dashboard.png" alt="Dashboard Project">
+        <img src="images/lambda-output.png" alt="Lambda Output Project">
+        <img src="images/sample-portfolio-image.png" alt="Portfolio Image">
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
